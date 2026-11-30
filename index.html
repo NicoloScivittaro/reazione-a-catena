@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101113" />
+    <meta
+      name="description"
+      content="Reazione a Catena, Nettuno. Concept digitale per bici e officina: esplora la meccanica, confronta i modelli demo e prepara la tua richiesta di intervento."
+    />
+    <title>Reazione a Catena — Ogni movimento inizia da qui</title>
+    <link rel="icon" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Vai al contenuto</a>
+    <header>
+      <a class="brand" href="#top"
+        ><svg viewBox="0 0 48 28" aria-hidden="true">
+          <path
+            d="M16 8L10 8A8 8 0 0 0 10 24H20A8 8 0 0 0 20 8M28 20H38A8 8 0 0 0 38 4H28A8 8 0 0 0 28 20M15 14H33"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4"
+          /></svg
+        ><span>REAZIONE<br />A CATENA</span></a
+      >
+      <nav aria-label="Navigazione principale">
+        <a href="#catalogo">Le biciclette</a
+        ><a href="#engineering">La meccanica</a
+        ><a href="#officina">L’officina</a>
+      </nav>
+      <a class="header-cta" href="#appuntamento">Prenota in officina ↗</a>
+    </header>
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="hero-meta">
+          <span>NETTUNO / CYCLING CULTURE</span
+          ><span>DESIGNED TO GO FURTHER.</span>
+        </div>
+        <h1>
+          <span>REAZIONE</span><span>A <i>CATENA.</i></span>
+        </h1>
+        <div class="hero-bike">
+          <img
+            src="/assets/hero.webp"
+            alt="Bicicletta concept illustrativa in carbonio, luce cinematografica"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="scan-line" aria-hidden="true"></div>
+        <div class="hero-side" aria-hidden="true">
+          FORM / FUNCTION / FREEDOM
+        </div>
+        <div class="hero-bottom">
+          <div>
+            <h2>OGNI MOVIMENTO<br />INIZIA DA <em>QUI.</em></h2>
+            <p>La tua bici. La tua strada. La tua prossima sfida.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="button lime" href="#catalogo"
+              >Trova la tua bici <span>↗</span></a
+            ><a class="text-link" href="#appuntamento">Prenota in officina</a>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#engineering"
+          ><span>ENTRA NELLA MECCANICA</span><i></i
+          ><span>SCROLL TO EXPLORE ↓</span></a
+        >
+      </section>
+      <section id="engineering" class="engineering">
+        <div class="engineering-sticky">
+          <div class="engineering-copy">
+            <span class="eyebrow">01 / THE ANATOMY OF A BIKE</span>
+            <h2>LA FORMA<br />DELLA<br /><em>PRECISIONE.</em></h2>
+            <p>Prima di ogni percorso,<br />un sistema che lavora insieme.</p>
+            <div
+              class="engineering-phases"
+              aria-label="Fasi della scomposizione"
+            >
+              <button data-phase="0">01 <span>The Machine</span></button
+              ><button data-phase="1">02 <span>The Breakdown</span></button
+              ><button data-phase="2">03 <span>The Transmission</span></button
+              ><button data-phase="3">04 <span>The Engineering</span></button
+              ><button data-phase="4">05 <span>The Assembly</span></button
+              ><button data-phase="5">06 <span>Ready to Ride</span></button>
+            </div>
+          </div>
+          <div class="engineering-stage">
+            <div class="stage-label">
+              <span>MODELLO 3D TECNICO ILLUSTRATIVO</span
+              ><span id="engineering-percent">0%</span>
+            </div>
+            <div id="bike-viewer"></div>
+            <div class="viewer-note">
+              GEOMETRIE ORIGINALI / NON RAPPRESENTA UN MODELLO IN VENDITA
+            </div>
+            <div
+              class="component-selectors"
+              role="group"
+              aria-label="Esplora i componenti"
+            ></div>
+            <p class="component-description" aria-live="polite">
+              Seleziona un componente per osservarne la funzione.
+            </p>
+            <p class="ride-caption">LA PRECISIONE FA LA DIFFERENZA.</p>
+          </div>
+          <button class="motion-control" aria-pressed="false">
+            Ferma le animazioni
+          </button>
+        </div>
+      </section>
+      <section id="chain-reaction" class="chain-section">
+        <div>
+          <span class="eyebrow">02 / CHAIN REACTION</span>
+          <h2>OGNI DETTAGLIO<br />TRASMETTE<br /><em>ENERGIA.</em></h2>
+          <p>
+            Un gesto sui pedali. Una sequenza precisa.<br />Dalla trasmissione
+            alla strada.
+          </p>
+        </div>
+        <div class="chain-machine">
+          <svg
+            viewBox="0 0 580 390"
+            aria-label="Catena e ingranaggi collegati con rapporto di rotazione coerente"
+          >
+            <g id="rear-gear"></g>
+            <g id="front-gear"></g>
+            <path id="chain-loop" fill="none" />
+            <path
+              d="M390 200L421 289M400 289H446"
+              stroke="currentColor"
+              stroke-width="8"
+              stroke-linecap="round"
+              class="svg-crank"
+            />
+            <circle
+              cx="390"
+              cy="200"
+              r="15"
+              fill="#101113"
+              stroke="currentColor"
+            />
+          </svg>
+          <div class="chain-labels">
+            <span>01 / CONTINUITÀ DEL MOVIMENTO</span
+            ><span>02 / PRECISIONE DEL CAMBIO</span
+            ><span>03 / CONTROLLO DELL’USURA</span>
+          </div>
+        </div>
+      </section>
+      <section id="catalogo" class="catalog light">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">03 / FIND YOUR MACHINE</span>
+            <h2>LA PROSSIMA<br /><em>È LA TUA.</em></h2>
+          </div>
+          <p>Non un’altra bicicletta.<br />Un altro modo di partire.</p>
+        </div>
+        <p class="demo-note">
+          CATALOGO CONCEPT · Modelli, caratteristiche e prezzi esclusivamente
+          dimostrativi. Nessuna disponibilità reale.
+        </p>
+        <div class="catalog-filters">
+          <label
+            >Categoria<select id="category-filter">
+              <option>Tutte</option>
+            </select></label
+          ><label
+            >Budget demo<select id="price-filter">
+              <option value="99999">Qualsiasi fascia</option>
+              <option value="1000">Fino a 1.000 €</option>
+              <option value="3000">Fino a 3.000 €</option>
+              <option value="5000">Fino a 5.000 €</option>
+            </select></label
+          ><label
+            >Utilizzo<select id="use-filter">
+              <option>Tutti</option>
+            </select></label
+          ><label
+            >Ordina<select id="sort-filter">
+              <option value="default">Selezione concept</option>
+              <option value="asc">Prezzo crescente</option>
+              <option value="desc">Prezzo decrescente</option>
+            </select></label
+          >
+        </div>
+        <div class="catalog-count" aria-live="polite"></div>
+        <div class="bike-grid"></div>
+        <div class="compare-tray" aria-live="polite">
+          <span>Seleziona fino a 3 bici per confrontarle.</span
+          ><button class="compare-button text-link" disabled>
+            Confronta (0)
+          </button>
+        </div>
+      </section>
+      <section id="configuratore" class="configurator">
+        <div class="config-visual">
+          <span class="eyebrow">04 / FIND YOUR PERFECT BIKE</span>
+          <h2>IL TUO<br />PROSSIMO<br /><em>PERCORSO.</em></h2>
+          <p>
+            Tu scegli la direzione.<br />Noi mettiamo in ordine le possibilità.
+          </p>
+          <img
+            src="/assets/bike-3.webp"
+            alt="Bicicletta gravel concept per il configuratore"
+            loading="lazy"
+          />
+        </div>
+        <div class="config-console">
+          <div class="console-top">
+            <span>RIDE PROFILE</span><span class="config-count">01 / 05</span>
+          </div>
+          <div class="config-progress"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="config-body"></div>
+          <p class="config-error" role="alert"></p>
+          <div class="config-nav">
+            <button class="config-back text-link">Indietro</button
+            ><button class="config-next button lime">Continua ↗</button>
+          </div>
+        </div>
+      </section>
+      <section id="officina" class="workshop">
+        <div class="workshop-photo">
+          <img
+            src="/assets/workshop.webp"
+            alt="Officina illustrativa: controllo di un cambio, immagine generata per il concept"
+            loading="lazy"
+          /><span>IMMAGINE ILLUSTRATIVA / NON FOTOGRAFIA DEL NEGOZIO</span>
+        </div>
+        <div class="workshop-copy">
+          <span class="eyebrow">05 / PRECISION WORKSHOP</span>
+          <h2>LA TUA BICI<br />MERITA<br /><em>IL MASSIMO.</em></h2>
+          <p>
+            Ascoltare un rumore. Trovare un gioco. Rimettere ogni cosa al suo
+            posto. Il lavoro che non si vede, si sente alla prima pedalata.
+          </p>
+          <p class="demo-note">
+            Servizi illustrativi da confermare con l’attività. L’intervento
+            viene valutato e concordato dall’officina.
+          </p>
+          <div class="services"></div>
+          <a class="button lime" href="#appuntamento"
+            >Richiedi un controllo ↗</a
+          >
+        </div>
+      </section>
+      <section id="bike-check" class="bike-check light">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">06 / BIKE CHECK</span>
+            <h2>ASCOLTA<br />LA TUA <em>BICI.</em></h2>
+          </div>
+          <p>Un indizio, non una diagnosi.<br />Troviamo da dove cominciare.</p>
+        </div>
+        <div class="check-workbench">
+          <div class="check-visual">
+            <div id="check-diagram"></div>
+            <div
+              class="check-zones"
+              role="group"
+              aria-label="Zone della bicicletta"
+            ></div>
+          </div>
+          <div class="check-controls">
+            <span class="selected-zone">SCEGLI UNA ZONA</span
+            ><label
+              >Che cosa noti?<select id="symptom">
+                <option>Rumore insolito</option>
+                <option>Difficoltà nel cambio</option>
+                <option>Pneumatico sgonfio</option>
+                <option>Frenata poco efficace</option>
+                <option>Gioco o movimento anomalo</option>
+                <option>Danno visibile</option>
+              </select></label
+            ><button class="run-check button dark">
+              Trova un punto di partenza ↗
+            </button>
+            <div class="check-result" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+      <section id="accessori" class="accessories">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">07 / EVERY DETAIL COUNTS</span>
+            <h2>IL RESTO<br />FA LA <em>DIFFERENZA.</em></h2>
+          </div>
+          <p>
+            Accessori e ricambi.<br />Un sistema, fino all’ultimo dettaglio.
+          </p>
+        </div>
+        <p class="demo-note">
+          Catalogo accessori illustrativo. Prezzi demo, compatibilità e
+          disponibilità da verificare.
+        </p>
+        <div
+          class="accessory-filters"
+          role="group"
+          aria-label="Categorie accessori"
+        ></div>
+        <div class="accessory-list"></div>
+      </section>
+      <section class="passion">
+        <span class="eyebrow">DRIVEN BY PASSION / NETTUNO</span>
+        <p>
+          Non vendiamo soltanto biciclette.<br />Ti aiutiamo a trovare<br /><em
+            >il tuo prossimo percorso.</em
+          >
+        </p>
+        <a class="text-link" href="#appuntamento">Parliamone in negozio ↗</a>
+      </section>
+      <section id="appuntamento" class="order-section light">
+        <div class="order-heading">
+          <span class="eyebrow">08 / WORKSHOP REQUEST</span>
+          <h2>SI RIPARTE<br />DA <em>QUI.</em></h2>
+          <p>
+            Prepara la richiesta.<br />Il prossimo passo lo concordiamo insieme.
+          </p>
+          <span class="order-reference">RAC / SERVICE DESK</span>
+        </div>
+        <form class="order-form" novalidate>
+          <div class="order-step-title">
+            <span>LA TUA RICHIESTA</span
+            ><span class="order-step-count">01 / 03</span>
+          </div>
+          <div class="order-body"></div>
+          <p class="order-error" role="alert"></p>
+          <div class="order-navigation">
+            <button type="button" class="order-back text-link">Indietro</button
+            ><button type="button" class="order-next button dark">
+              Continua ↗
+            </button>
+          </div>
+          <p class="privacy-note">
+            Demo locale: nessun dato personale salvato o inviato. Foto da
+            allegare manualmente su WhatsApp. Nessun appuntamento confermato
+            automaticamente.
+          </p>
+        </form>
+      </section>
+      <footer>
+        <div class="footer-image">
+          <img
+            src="/assets/ride.webp"
+            loading="lazy"
+            alt="Ciclista su un percorso costiero, fotografia illustrativa generata per la demo"
+          />
+        </div>
+        <div class="footer-top">
+          <span>YOUR NEXT RIDE STARTS HERE.</span
+          ><a href="#top">TORNA ALL’INIZIO ↑</a>
+        </div>
+        <h2>NON RESTARE<br /><em>FERMO.</em></h2>
+        <div class="footer-info">
+          <a class="brand" href="#top"
+            ><span>REAZIONE<br />A CATENA</span></a
+          >
+          <div>
+            <p>Via Santa Maria, 114<br />00048 Nettuno · Roma</p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Reazione+a+Catena+Via+Santa+Maria+114+Nettuno"
+              target="_blank"
+              rel="noopener"
+              >Indicazioni stradali ↗</a
+            >
+          </div>
+          <div>
+            <a href="tel:+393298182537">329 818 2537</a
+            ><a href="#appuntamento">Richiesta officina</a
+            ><button data-info="contacts">Orari e social</button
+            ><button data-info="privacy">Privacy demo</button>
+          </div>
+        </div>
+        <div class="footer-credits">
+          <span>REAZIONE A CATENA / CONCEPT DEMO</span
+          ><span>Digital experience by <strong>Betamola Studio.</strong></span>
+        </div>
+      </footer>
+    </main>
+    <dialog id="product-dialog" aria-labelledby="product-title">
+      <button class="dialog-close" aria-label="Chiudi scheda">×</button>
+      <div class="product-image"></div>
+      <div class="product-info"></div>
+    </dialog>
+    <dialog id="compare-dialog" aria-label="Confronto biciclette">
+      <button class="dialog-close" aria-label="Chiudi confronto">×</button
+      ><span class="eyebrow">CATALOGO DEMO / CONFRONTO TECNICO</span>
+      <h2>IL CONFRONTO.</h2>
+      <div class="comparison-table"></div>
+    </dialog>
+    <dialog id="info-dialog" aria-labelledby="info-title">
+      <button class="dialog-close" aria-label="Chiudi informazione">×</button>
+      <h2 id="info-title"></h2>
+      <p></p>
+    </dialog>
+    <div class="toast" role="status"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
